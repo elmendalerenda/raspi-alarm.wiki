@@ -14,8 +14,11 @@ curl -sSL https://get.rvm.io | bash -s stable --ruby
 
 ## Music Server: Mopidy
 * [Mopidy installation instructions](https://docs.mopidy.com/en/latest/installation/raspberrypi/)
+* [Web client](https://docs.mopidy.com/en/latest/ext/web/#mopidy-musicbox-webclient)
 
-For setting alarms based on Spotify playlists you must install the [mopidy-spotify](https://github.com/mopidy/mopidy-spotify) extension (spotify premium required).
+For setting alarms based on Spotify playlists you must install the [mopidy-spotify](https://github.com/mopidy/mopidy-spotify) extension (spotify premium required). Consider installing this package with pip, that will require the python-dev package.
+
+
 
 
  
