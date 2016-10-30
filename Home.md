@@ -11,3 +11,11 @@
 ```bash
 curl -sSL https://get.rvm.io | bash -s stable --ruby
 ``` 
+
+## Music Server: Mopidy
+* [Mopidy installation instructions](https://docs.mopidy.com/en/latest/installation/raspberrypi/)
+
+For setting alarms based on Spotify playlists you must install the [mopidy-spotify](https://github.com/mopidy/mopidy-spotify) extension.
+
+
+ 
