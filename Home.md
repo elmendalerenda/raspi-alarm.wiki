@@ -9,8 +9,12 @@
 ## Ruby
  Install [rvm](https://rvm.io/rvm/install) and last ruby with
 ```bash
-curl -sSL https://get.rvm.io | bash -s stable --ruby
+$> curl -sSL https://get.rvm.io | bash -s stable --ruby
 ``` 
+ and bundler
+```bash
+$> gem install bundler
+```
 
 ## Music Server: Mopidy
 * [Mopidy installation instructions](https://docs.mopidy.com/en/latest/installation/raspberrypi/) and [run as a service instruction)[https://docs.mopidy.com/en/latest/service/]
