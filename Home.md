@@ -1,5 +1,10 @@
+# Hardware Requirements
+* A Raspberry Pi, any version
+* SD Card >= 8Gb
+* Speakers
+* Wifi USB Adapter (optional)
 
-# Requirements and installation steps
+# System Requirements and installation steps
 
 ## Raspbian with wireless internet
 
@@ -16,7 +21,7 @@ $> curl -sSL https://get.rvm.io | bash -s stable --ruby
 $> gem install bundler
 ```
 
-## Music Server: Mopidy
+## MPD Music Server: Mopidy
 * [Mopidy installation instructions](https://docs.mopidy.com/en/latest/installation/raspberrypi/) and [run as a service instruction)[https://docs.mopidy.com/en/latest/service/]
 * [Web client](https://docs.mopidy.com/en/latest/ext/web/#mopidy-musicbox-webclient)
 
