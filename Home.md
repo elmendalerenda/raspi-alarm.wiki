@@ -16,10 +16,15 @@
 ```bash
 $> curl -sSL https://get.rvm.io | bash -s stable --ruby
 ``` 
- and bundler
+ bundler
 ```bash
 $> gem install bundler
 ```
+ and configure rvm to work with cron
+```bash
+$> rvm cron setup
+```
+
 
 ## MPD Music Server: Mopidy
 * [Mopidy installation instructions](https://docs.mopidy.com/en/latest/installation/raspberrypi/) and [run as a service instruction](https://docs.mopidy.com/en/latest/service/)
