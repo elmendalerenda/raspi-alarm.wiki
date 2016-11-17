@@ -12,19 +12,14 @@
 * [setup wireless manual](https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md)
 
 ## Ruby
- Install [rvm](https://rvm.io/rvm/install) and last ruby with
+ Install ruby
 ```bash
-$> curl -sSL https://get.rvm.io | bash -s stable --ruby
+$> sudo apt-get install ruby
 ``` 
- bundler
+and bundler
 ```bash
 $> gem install bundler
 ```
- and configure rvm to work with cron
-```bash
-$> rvm cron setup
-```
-
 
 ## MPD Music Server: Mopidy
 * [Mopidy installation instructions](https://docs.mopidy.com/en/latest/installation/raspberrypi/) and [run as a service instruction](https://docs.mopidy.com/en/latest/service/)
